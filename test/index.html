@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Premium Hajj & Umrah Packages</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================
+   GLOWING NOOR CURSOR
+========================= */
+
+/* Hide default cursor */
+body {
+    cursor: none;
+}
+
+/* Cursor core */
+.cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    box-shadow:
+        0 0 10px rgba(255, 255, 255, 0.8),
+        0 0 25px rgba(255, 255, 255, 0.6),
+        0 0 45px rgba(255, 255, 255, 0.4);
+    transition: transform 0.08s ease-out;
+}
+
+/* Cursor hover expansion */
+a:hover ~ .cursor,
+button:hover ~ .cursor {
+    transform: translate(-50%, -50%) scale(1.6);
+}
+
+        /* =========================
+           GLOBAL STYLES
+        ========================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* =========================
+           NAVBAR
+        ========================== */
+        /* =========================
+   GLASS STICKY NAVBAR
+========================= */
+.glass-navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Container */
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+/* Links */
+.nav-links a {
+    margin-left: 28px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    position: relative;
+}
+
+/* Hover underline glow */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   NOOR GLOW EFFECT
+========================= */
+.noor-glow {
+    position: absolute;
+    bottom: -30px;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    pointer-events: none;
+    background: radial-gradient(
+        ellipse at top,
+        rgba(255, 255, 255, 0.45),
+        rgba(255, 255, 255, 0.15),
+        transparent 70%
+    );
+    filter: blur(12px);
+    animation: noorPulse 6s ease-in-out infinite;
+}
+
+/* Soft breathing animation */
+@keyframes noorPulse {
+    0% {
+        opacity: 0.5;
+    }
+    50% {
+        opacity: 0.9;
+    }
+    100% {
+        opacity: 0.5;
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+}
+
+
+        /* =========================
+           HERO SECTION
+        ========================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(to right, rgba(2,6,23,0.85), rgba(2,6,23,0.4)),
+                        url('https://images.unsplash.com/photo-1580745294621-37c5d77c57a8') center/cover no-repeat;
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: #facc15;
+        }
+
+        .hero p {
+            margin-top: 20px;
+            max-width: 600px;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .hero-buttons {
+            margin-top: 30px;
+        }
+
+        .btn-primary {
+            padding: 14px 28px;
+            background: linear-gradient(135deg, #facc15, #eab308);
+            color: #000;
+            font-weight: 600;
+            border-radius: 40px;
+            margin-right: 15px;
+        }
+
+        .btn-outline {
+            padding: 14px 28px;
+            border: 1px solid #facc15;
+            border-radius: 40px;
+            color: #facc15;
+        }
+
+        /* =========================
+           FEATURES
+        ========================== */
+        .features {
+            padding: 100px 20px;
+            background: #020617;
+        }
+
+        .features-grid {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 30px;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .feature-card h3 {
+            margin-bottom: 12px;
+            color: #facc15;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            opacity: 0.85;
+        }
+
+        /* =========================
+           PACKAGES
+        ========================== */
+        .packages {
+            padding: 100px 20px;
+            background: linear-gradient(180deg, #020617, #020617);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            color: #facc15;
+        }
+
+        .package-grid {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .package-card {
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 25px;
+            padding: 35px;
+            text-align: center;
+        }
+
+        .package-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 28px;
+            color: #facc15;
+            margin: 15px 0;
+        }
+
+        /* =========================
+           CTA
+        ========================== */
+        .cta {
+            padding: 120px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #facc15, #eab308);
+            color: #000;
+        }
+
+        .cta h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        /* =========================
+           FOOTER
+        ========================== */
+        footer {
+            padding: 40px;
+            text-align: center;
+            background: #020617;
+            font-size: 13px;
+            opacity: 0.7;
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================== */
+        @media(max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="glass-navbar">
+    <div class="nav-container">
+        <div class="logo">SkyPilgrims</div>
+
+        <nav class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Packages</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Noor Glow Layer -->
+    <div class="noor-glow"></div>
+</header>
+
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Your Journey to <span>Hajj & Umrah</span><br>Starts with Trust</h1>
+        <p>
+            Experience spiritually fulfilling, premium, and worry-free Hajj & Umrah packages
+            designed with care, transparency, and modern comfort.
+        </p>
+        <div class="hero-buttons">
+            <a href="#" class="btn-primary">Explore Packages</a>
+            <a href="#" class="btn-outline">Talk to Expert</a>
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="features-grid">
+        <div class="feature-card">
+            <h3>AI-Guided Planning</h3>
+            <p>Smart itinerary planning and real-time assistance for pilgrims.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Verified Hotels</h3>
+            <p>Hand-picked hotels near Haram for maximum comfort.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Trusted Experience</h3>
+            <p>Years of experience with thousands of satisfied pilgrims.</p>
+        </div>
+    </div>
+</section>
+
+<section class="packages">
+    <div class="section-title">
+        <h2>Popular Packages</h2>
+    </div>
+    <div class="package-grid">
+        <div class="package-card">
+            <h3>Economy Umrah</h3>
+            <div class="price">£1,295</div>
+            <p>Affordable & reliable package for everyone.</p>
+        </div>
+        <div class="package-card">
+            <h3>Premium Umrah</h3>
+            <div class="price">£1,995</div>
+            <p>Luxury hotels & VIP services.</p>
+        </div>
+        <div class="package-card">
+            <h3>Hajj Special</h3>
+            <div class="price">£6,500</div>
+            <p>Complete guided Hajj experience.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Begin Your Sacred Journey Today</h2>
+    <a href="#" class="btn-primary">Get Consultation</a>
+</section>
+
+<footer>
+    © 2025 SkyPilgrims. All Rights Reserved.
+</footer>
+<!-- Glowing Cursor -->
+<div class="cursor"></div>
+<script>
+    // Select the glowing cursor element
+    const cursor = document.querySelector('.cursor');
+
+    // Listen to mouse movement on the entire document
+    document.addEventListener('mousemove', (event) => {
+        // Update cursor position to match mouse coordinates
+        cursor.style.left = event.clientX + 'px';
+        cursor.style.top = event.clientY + 'px';
+    });
+</script>
+
+</body>
+</html>
